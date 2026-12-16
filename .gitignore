@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+runs/
+varloop-run-card.svg
+varloop-run-card.png
+varloop-results-card.svg
+varloop-results-card.png
